@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: antiquewhite;
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 700px;
+
+}
+h1 {
+    text-align: center;
+    color: black;
+    padding-bottom: 20px;
+    border-bottom: 2px solid ;
+}
+h2 {
+    color: black;
+    margin-bottom: 20px;
+}
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+nav a{
+    text-decoration: underline;
+
+}
+nav a:hover {
+    text-decoration: underline;
+}
+.activity{
+    background-color: whitesmoke;
+    padding: 15px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    border-left: 4px solid;
+    box-shadow: 0 2px black;
+
+}
+.activity a{
+     text-decoration: none;
+    color: #007BFF;
+    float: right;
+    margin-left: 10px;
+    font-size: 14px;
+}
+.activity a:hover{
+     text-decoration: underline;
+}
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+button {
+    background-color: #007BFF;
+    color: antiquewhite;
+    border: 10px 20px;
+    padding: 10px 20px;
+     border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+select, input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}

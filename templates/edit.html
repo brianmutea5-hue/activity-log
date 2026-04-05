@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>
+    Majembe edit activaties
+</h1>
+<form method ='POST'>
+    <label>Day</label>
+    <select name ="day">
+    {% for day in days %}
+        <option value="{{ day }}">{{ day }}" {% if day == activity.day %}selected{% endif %}> {{ day }}</option>
+    {% endfor %}
+    </select>
+    <br><br>
+    <label>Activity:</label>
+    <input type="text" name="description" value="{{ activity.description }}" required>
+    <br><br>
+    <button type ="submit">Add Activity</button>
+</form>
+
+{% endblock %}
+

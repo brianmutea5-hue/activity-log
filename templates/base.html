@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Activity log</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename = 'style.css')}}"
+</head>
+<body>
+    <h1> Majembe Challenge</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/add">log activity</a>
+        </nav>
+        <hr>
+        {% block content %} {% endblock %}
+
+</body>
+</html>

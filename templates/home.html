@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}home{% endblock %}
+{% block content %}
+<h2>welcome to majembes challenges</h2>
+    {% if activities %}
+    {% for activity in activities %}
+        <div class="activity">
+            <strong>{{ activity.day }}:</strong> {{ activity.description}}
+            <a href="/edit/{{ activity.id }}"> Edit</a>
+            <a href="/delete/{{ activity.id }}">Delete</a>
+        </div>
+            
+    {% else %}
+        <p> No activities logged yet.</p>
+    {% endif %}
+
+    {% endblock %}
